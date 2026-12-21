@@ -77,6 +77,15 @@
 .post-content a { color: var(--forest-light); font-weight: 700; text-decoration-thickness: 1px; text-underline-offset: 3px; }
 .post-content pre { overflow-x: auto; padding: 20px; color: var(--ink); background: var(--panel); font-size: 14px; line-height: 1.55; }
 .post-content code { font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace; font-size: .9em; }
+/* Prism token colors (assets/js/code-highlight.js). Every color is at least 4.5:1 against --panel in its theme. */
+.post-content pre { --tok-comment: #44544b; --tok-keyword: #6b2d6e; --tok-string: #8a3b12; --tok-number: #7a4b00; --tok-type: #0f5148; --tok-func: #1a5280; }
+:root[data-theme="dark"] .post-content pre { --tok-comment: #93a39a; --tok-keyword: #d6a3e0; --tok-string: #e7b27a; --tok-number: #e0c070; --tok-type: #8fd1c0; --tok-func: #8db8f0; }
+.post-content .token.comment, .post-content .token.prolog, .post-content .token.doctype, .post-content .token.cdata { color: var(--tok-comment); font-style: italic; }
+.post-content .token.keyword, .post-content .token.boolean, .post-content .token.tag > .token.tag { color: var(--tok-keyword); font-weight: 700; }
+.post-content .token.class-name, .post-content .token.namespace, .post-content .token.builtin { color: var(--tok-type); }
+.post-content .token.string, .post-content .token.char, .post-content .token.attr-value, .post-content .token.regex { color: var(--tok-string); }
+.post-content .token.number, .post-content .token.constant, .post-content .token.symbol { color: var(--tok-number); }
+.post-content .token.function, .post-content .token.attr-name, .post-content .token.property, .post-content .token.atrule { color: var(--tok-func); }
 .related-posts { margin-top: 52px; padding-top: 28px; border-top: 1px solid var(--line); }
 .related-posts-list { margin: 18px 0 0; padding: 0; list-style: none; }
 .related-posts-list li + li { margin-top: 14px; }
